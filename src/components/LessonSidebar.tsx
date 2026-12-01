@@ -26,9 +26,9 @@ export const LessonSidebar: React.FC<LessonSidebarProps> = ({
   const maxStars = lessons.length * 3;
 
   const content = (
-    <div className="flex h-full flex-col">
+    <div className="flex h-full min-h-0 flex-col">
       {/* Sidebar Header */}
-      <div className="border-b border-slate-800/80 p-4">
+      <div className="shrink-0 border-b border-slate-800/80 p-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Trophy className="h-4 w-4 text-amber-400" />
@@ -71,7 +71,7 @@ export const LessonSidebar: React.FC<LessonSidebarProps> = ({
       </div>
 
       {/* Lessons List */}
-      <div className="flex-1 overflow-y-auto p-3 space-y-1.5">
+      <div className="min-h-0 flex-1 overflow-y-auto p-3 space-y-1.5">
         {lessons.map((lesson) => {
           const lp = progress[lesson.id];
           const isCurrent = lesson.id === currentLessonId;
@@ -81,7 +81,8 @@ export const LessonSidebar: React.FC<LessonSidebarProps> = ({
             <button
               key={lesson.id}
               type="button"
-              onClick={() => {
+              onClick={(e) => {
+                e.currentTarget.blur();
                 onSelectLesson(lesson.id);
                 onCloseMobile();
               }}
@@ -175,7 +176,7 @@ export const LessonSidebar: React.FC<LessonSidebarProps> = ({
   return (
     <>
       {/* Desktop persistent sidebar */}
-      <aside className="hidden lg:block w-76 xl:w-80 shrink-0 rounded-2xl border border-slate-800/90 bg-slate-900/65 backdrop-blur-md overflow-hidden self-start sticky top-24 max-h-[calc(100vh-7.5rem)]">
+      <aside className="hidden lg:flex lg:flex-col w-76 xl:w-80 shrink-0 rounded-2xl border border-slate-800/90 bg-slate-900/65 backdrop-blur-md overflow-hidden self-start sticky top-24 h-[calc(100vh-7.5rem)]">
         {content}
       </aside>
 
