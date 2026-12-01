@@ -4,7 +4,7 @@ React, TypeScript va Tailwind CSS yordamida noldan ruscha (ЙЦУКЕН / Kirill
 
 ## Asosiy imkoniyatlar
 
-- **Bosqichma-bosqich 13 ta dars:** Asosiy qator (`А`, `О`, `В`, `Л`, `Ы`, `Д`, `Ф`, `Ж`, `П`, `Р`), yuqori qator (`К`, `Е`, `Н`, `Г`, `У`, `Ш`, `Ц`, `Щ`, `Й`, `З`, `Х`, `Ъ`), pastki qator (`М`, `И`, `Т`, `Ь`, `С`, `Б`, `Ч`, `Ю`, `Я`), kundalik ruscha so‘zlar, tinish belgilari hamda raqamlar.
+- **Bosqichma-bosqich 20 ta dars:** Asosiy qator (`А`, `О`, `В`, `Л`, `Ы`, `Д`, `Ф`, `Ж`, `П`, `Р`), yuqori qator (`К`, `Е`, `Н`, `Г`, `У`, `Ш`, `Ц`, `Щ`, `Й`, `З`, `Х`, `Ъ`), pastki qator (`М`, `И`, `Т`, `Ь`, `С`, `Б`, `Ч`, `Ю`, `Я`), hamda alifbo yakunlangandan so‘ng (`11–20-darslar`) har biri 40 ta so‘zdan iborat kundalik so‘zlar, tinish belgilari, raqamlar va mavzuli tezlik matnlari.
 - **Smart Klaviatura Mapping (`event.code`):** Kompyuterda klaviatura tili inglizcha yoki o‘zbekchada turgan bo‘lsa ham, tugmalar avtomatik ruscha ЙЦУКЕН harflari sifatida qabul qilinadi.
 - **Interaktiv Vizual Klaviatura va Barmoq Ko‘rsatkichlari:** Har bir tugma barmoq rang zonalariga bo‘lingan, navbatdagi tugma va kerakli `Shift` tugmasi yorqin ajratiladi, ekranda esa qaysi barmoq bilan bosish kerakligi haqida matnli va vizual qo‘llanma ko‘rsatiladi.
 - **Web Audio API ovoz effekti:** Tashqi audio fayllarsiz mexanik tugma bosish, xato va yakunlash ovozlari (ovozni o‘chirib-yoqish tugmasi bilan).

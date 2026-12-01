@@ -140,11 +140,11 @@ export const LessonSidebar: React.FC<LessonSidebarProps> = ({
                     </span>
                   </div>
                 ) : (
-                  <div className="flex flex-wrap justify-end gap-1 max-w-[68px] shrink-0">
+                  <div className="flex flex-wrap justify-end gap-1 max-w-[82px] shrink-0">
                     {lesson.newKeys.slice(0, 3).map((k) => (
                       <span
                         key={k}
-                        className="inline-flex h-5 min-w-5 items-center justify-center rounded bg-slate-800/90 px-1 font-mono-typing text-[10px] font-semibold uppercase text-slate-300 border border-slate-700/70"
+                        className="inline-flex h-5 min-w-5 items-center justify-center whitespace-nowrap rounded bg-slate-800/90 px-1.5 font-mono-typing text-[10px] font-semibold text-slate-300 border border-slate-700/70"
                       >
                         {k}
                       </span>
